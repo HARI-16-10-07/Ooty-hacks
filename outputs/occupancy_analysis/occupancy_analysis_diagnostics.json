@@ -1,0 +1,150 @@
+{
+  "analysis_mode": "descriptive_observation_baseline_only",
+  "occupancy_model_fitted": false,
+  "detection_probability_estimated": false,
+  "occupancy_probability_estimated": false,
+  "supervised_training_or_evaluation_performed": false,
+  "reference_occupancy_opened_or_used": false,
+  "blind_labels_read": false,
+  "input_rows": {
+    "surveys.csv": 5864,
+    "detector_outputs.csv": 58637,
+    "habitat_by_wave.csv": 492,
+    "sites.csv": 120,
+    "species.csv": 10
+  },
+  "observed_types": {
+    "surveys.csv": {
+      "survey_id": "text",
+      "site_id": "text",
+      "wave": "text",
+      "replicate": "integer-like numeric",
+      "modality": "text",
+      "scheduled_minutes": "integer-like numeric",
+      "active_minutes": "integer-like numeric",
+      "noise_index": "numeric",
+      "obstruction_index": "numeric",
+      "rain_index": "numeric",
+      "firmware": "text",
+      "time_of_day": "text"
+    },
+    "detector_outputs.csv": {
+      "survey_id": "text",
+      "species_id": "text",
+      "reported_detection": "text",
+      "model_score": "mixed numeric/text",
+      "event_count": "integer-like numeric"
+    },
+    "habitat_by_wave.csv": {
+      "site_id": "text",
+      "wave": "text",
+      "canopy_fraction": "numeric",
+      "fragmentation": "numeric",
+      "disturbance_index": "numeric",
+      "water_availability": "numeric"
+    },
+    "sites.csv": {
+      "site_id": "text",
+      "region": "text",
+      "elevation_m": "integer-like numeric",
+      "initial_canopy": "numeric",
+      "initial_isolation": "numeric",
+      "audit_cost": "integer-like numeric"
+    },
+    "species.csv": {
+      "species_id": "text",
+      "guild": "text",
+      "audio_suitability": "numeric",
+      "camera_suitability": "numeric",
+      "conservation_weight": "integer-like numeric"
+    }
+  },
+  "duplicates": {
+    "surveys.csv": {
+      "source_rows": 5864,
+      "incomplete_key_rows": 0,
+      "repeated_key_groups": 104,
+      "exact_duplicate_groups": 104,
+      "exact_duplicate_rows_removed": 104,
+      "conflicting_duplicate_groups": 0,
+      "conflicting_duplicate_rows_excluded": 0,
+      "unique_complete_keys": 5760,
+      "records_retained_for_analysis": 5760
+    },
+    "detector_outputs.csv": {
+      "source_rows": 58637,
+      "incomplete_key_rows": 0,
+      "repeated_key_groups": 1037,
+      "exact_duplicate_groups": 1037,
+      "exact_duplicate_rows_removed": 1037,
+      "conflicting_duplicate_groups": 0,
+      "conflicting_duplicate_rows_excluded": 0,
+      "unique_complete_keys": 57600,
+      "records_retained_for_analysis": 57600
+    },
+    "habitat_by_wave.csv": {
+      "source_rows": 492,
+      "incomplete_key_rows": 0,
+      "repeated_key_groups": 12,
+      "exact_duplicate_groups": 12,
+      "exact_duplicate_rows_removed": 12,
+      "conflicting_duplicate_groups": 0,
+      "conflicting_duplicate_rows_excluded": 0,
+      "unique_complete_keys": 480,
+      "records_retained_for_analysis": 480
+    },
+    "sites.csv": {
+      "source_rows": 120,
+      "incomplete_key_rows": 0,
+      "repeated_key_groups": 0,
+      "exact_duplicate_groups": 0,
+      "exact_duplicate_rows_removed": 0,
+      "conflicting_duplicate_groups": 0,
+      "conflicting_duplicate_rows_excluded": 0,
+      "unique_complete_keys": 120,
+      "records_retained_for_analysis": 120
+    },
+    "species.csv": {
+      "source_rows": 10,
+      "incomplete_key_rows": 0,
+      "repeated_key_groups": 0,
+      "exact_duplicate_groups": 0,
+      "exact_duplicate_rows_removed": 0,
+      "conflicting_duplicate_groups": 0,
+      "conflicting_duplicate_rows_excluded": 0,
+      "unique_complete_keys": 10,
+      "records_retained_for_analysis": 10
+    }
+  },
+  "detector_coverage": {
+    "unique_usable_survey_ids": 5760,
+    "catalog_species_ids": 10,
+    "expected_cartesian_keys": 57600,
+    "unique_detector_keys_in_expected_cartesian": 55282,
+    "missing_expected_detector_keys": 2318,
+    "observed_key_coverage_percent": 95.97569444444444,
+    "unique_detector_key_groups": 57600,
+    "exact_duplicate_rows_removed": 1037,
+    "conflicting_detector_key_groups": 0,
+    "unique_keys_without_matching_source_survey": 1623,
+    "unique_keys_for_excluded_survey_records": 0,
+    "unique_keys_with_unlisted_species": 715,
+    "rows_missing_detector_key_part": 0
+  },
+  "detector_reported_detection_status_counts": {
+    "positive": 8270,
+    "negative": 44628,
+    "missing": 4702,
+    "invalid": 0
+  },
+  "active_effort_status_counts": {
+    "qualified": 5241,
+    "zero": 443,
+    "negative": 19,
+    "missing": 57,
+    "invalid": 0
+  },
+  "excluded_survey_ids_with_duplicate_conflicts": 0,
+  "site_species_wave_group_count": 5750,
+  "potential_follow_up_signal_count": 342
+}
