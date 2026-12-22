@@ -8,6 +8,7 @@ rates use qualified positive active minutes only.
 
 import argparse
 import csv
+import json
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Set, Tuple
@@ -112,6 +113,13 @@ def _cell_to_text(value: object) -> str:
 def _is_missing(value: object) -> bool:
     """Recognize blank and explicit null-like CSV tokens without changing text."""
     return value is None or str(value).strip().upper() in MISSING_TOKENS
+
+
+def _normalize_wave_label(value: object) -> str:
+    """Trim and uppercase wave labels without mapping unknown categories."""
+    if _is_missing(value):
+        return ""
+    return str(value).strip().upper()
 
 
 def _coerce_frame(frame: pd.DataFrame, label: str) -> pd.DataFrame:
@@ -488,14 +496,14 @@ def _wave_summary(
     detectors: pd.DataFrame,
     source_detector_ids: Set[str],
 ) -> pd.DataFrame:
-    """Build wave-level counts and effort-qualified detection rates."""
+    """Build wave-level metrics using the normalized internal wave key."""
     rows: List[Dict[str, object]] = []
-    eligible_surveys = surveys.loc[
-        ~surveys["wave"].map(_is_missing)
-    ]
-    for wave in eligible_surveys["wave"].drop_duplicates().tolist():
-        survey_group = eligible_surveys.loc[eligible_surveys["wave"] == wave]
-        detector_group = detectors.loc[detectors["wave"] == wave]
+    eligible_surveys = surveys.loc[surveys["__wave_key"] != ""]
+    for wave in eligible_surveys["__wave_key"].drop_duplicates().tolist():
+        survey_group = eligible_surveys.loc[
+            eligible_surveys["__wave_key"] == wave
+        ]
+        detector_group = detectors.loc[detectors["__wave_key"] == wave]
         row: Dict[str, object] = {"wave": wave}
         row.update(
             _group_metrics(survey_group, detector_group, source_detector_ids)
@@ -509,7 +517,7 @@ def _species_wave_summary(
     detectors: pd.DataFrame,
     source_detector_ids: Set[str],
 ) -> pd.DataFrame:
-    """Build exact species-by-wave metrics without filling absent combinations."""
+    """Build exact species-by-normalized-wave metrics without absent combinations."""
     rows: List[Dict[str, object]] = []
     if detectors.empty:
         return pd.DataFrame(
@@ -517,7 +525,7 @@ def _species_wave_summary(
         )
 
     for (species_id, wave), detector_group in detectors.groupby(
-        ["species_id", "wave"], sort=False, dropna=False
+        ["species_id", "__wave_key"], sort=False, dropna=False
     ):
         survey_ids = set(detector_group["survey_id"])
         survey_group = surveys.loc[surveys["survey_id"].isin(survey_ids)]
@@ -667,10 +675,14 @@ def _environmental_analysis(
     scopes: List[Tuple[str, Optional[str], pd.DataFrame]] = [
         ("overall", None, merged)
     ]
-    valid_wave_rows = merged.loc[~merged["wave"].map(_is_missing)]
-    for wave in valid_wave_rows["wave"].drop_duplicates().tolist():
+    valid_wave_rows = merged.loc[merged["__wave_key"] != ""]
+    for wave in valid_wave_rows["__wave_key"].drop_duplicates().tolist():
         scopes.append(
-            ("wave", wave, valid_wave_rows.loc[valid_wave_rows["wave"] == wave])
+            (
+                "wave",
+                wave,
+                valid_wave_rows.loc[valid_wave_rows["__wave_key"] == wave],
+            )
         )
 
     for scope, wave, scope_frame in scopes:
@@ -742,6 +754,15 @@ def analyze_frames(
 
     survey_types = _infer_column_types(surveys)
     detector_types = _infer_column_types(detectors)
+    original_wave_counts = surveys["wave"].value_counts(dropna=False).to_dict()
+    wave_label_mapping = [
+        {
+            "original_label": label,
+            "normalized_label": _normalize_wave_label(label),
+            "source_row_count": int(count),
+        }
+        for label, count in sorted(original_wave_counts.items())
+    ]
     numeric_type_validation = {
         "surveys.csv": _validate_numeric_columns(
             surveys, SURVEY_NUMERIC_COLUMNS
@@ -764,6 +785,9 @@ def analyze_frames(
         detectors, ("survey_id", "species_id")
     )
     survey_metrics = _effort_fields(survey_metrics)
+    survey_metrics["__wave_key"] = survey_metrics["wave"].map(
+        _normalize_wave_label
+    )
     detector_metrics = _detector_status_fields(detector_metrics)
 
     survey_ids_with_conflicts = {
@@ -779,6 +803,7 @@ def analyze_frames(
     survey_join_columns = (
         "survey_id",
         "wave",
+        "__wave_key",
         "__active_minutes_numeric",
         "__effort_status",
     ) + ENVIRONMENT_COLUMNS
@@ -788,9 +813,9 @@ def analyze_frames(
         how="inner",
         validate="many_to_one",
     )
-    matched_wave = matched.loc[~matched["wave"].map(_is_missing)]
+    matched_wave = matched.loc[matched["__wave_key"] != ""]
     eligible_wave_surveys = survey_metrics.loc[
-        ~survey_metrics["wave"].map(_is_missing)
+        survey_metrics["__wave_key"] != ""
     ]
 
     wave_summary = _wave_summary(
@@ -865,6 +890,7 @@ def analyze_frames(
         "detector_source_rows": len(detectors),
         "survey_column_types": survey_types,
         "detector_column_types": detector_types,
+        "wave_label_mapping": wave_label_mapping,
         "numeric_type_validation": numeric_type_validation,
         "survey_duplicates": survey_duplicates,
         "detector_duplicates": detector_duplicates,
@@ -927,6 +953,20 @@ def render_report(result: SamplingAnalysis) -> str:
     overall_environment = result.environmental_analysis.loc[
         result.environmental_analysis["scope"] == "overall"
     ]
+    wave_mapping = pd.DataFrame(
+        metadata["wave_label_mapping"],
+        columns=("original_label", "normalized_label", "source_row_count"),
+    )
+    wave_mapping["original_label"] = wave_mapping["original_label"].map(
+        lambda value: "`{}`".format(json.dumps(value, ensure_ascii=False))
+    )
+    wave_mapping = wave_mapping.rename(
+        columns={
+            "original_label": "original label (JSON-quoted)",
+            "normalized_label": "normalized label",
+            "source_row_count": "source rows",
+        }
+    )
     environment_columns = (
         "environmental_variable",
         "valid_environment_value_survey_count",
@@ -984,7 +1024,7 @@ def render_report(result: SamplingAnalysis) -> str:
         "- Read only `surveys.csv` and `detector_outputs.csv`; no reference occupancy data was read.",
         "- Required columns were validated. Observed value types are described below; numeric values are parsed for analysis without modifying source files.",
         "- Survey joins use exact `survey_id` text. Identifiers are not trimmed or otherwise normalized.",
-        "- Wave and species categories are also grouped exactly as stored; no case or whitespace normalization is applied.",
+        "- Wave categories are grouped by trimming surrounding whitespace and uppercasing only. Unknown labels keep that transformed spelling; no semantic mappings or aliases are applied. Original source `wave` values remain unchanged. Species IDs remain exact.",
         "- Only fully identical duplicate rows are collapsed. Conflicting duplicate-key groups are excluded from metrics and reported; no conflicting values are selected or aggregated.",
         "- `reported_detection` values `1` and `true` count as positive; `0` and `false` count as negative. Other values are classified as missing or invalid.",
         "- `event_count` is kept separate. Only finite nonnegative integer values are summed; negative, missing, and invalid values are excluded and counted.",
@@ -1002,6 +1042,19 @@ def render_report(result: SamplingAnalysis) -> str:
         ),
         "- Numeric-field parse checks: {}. Percent-suffixed `model_score` values remain text and are not converted.".format(
             "; ".join(numeric_validation)
+        ),
+        "",
+        "## Wave-label normalization",
+        "",
+        "The map below lists every distinct original `wave` value in `surveys.csv`; original labels are JSON-quoted so whitespace is visible. Counts are raw source-row counts.",
+        "",
+        _markdown_table(
+            wave_mapping,
+            (
+                "original label (JSON-quoted)",
+                "normalized label",
+                "source rows",
+            ),
         ),
         "",
         "## Duplicate handling",

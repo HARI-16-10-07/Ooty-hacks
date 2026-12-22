@@ -5,7 +5,7 @@
 - Read only `surveys.csv` and `detector_outputs.csv`; no reference occupancy data was read.
 - Required columns were validated. Observed value types are described below; numeric values are parsed for analysis without modifying source files.
 - Survey joins use exact `survey_id` text. Identifiers are not trimmed or otherwise normalized.
-- Wave and species categories are also grouped exactly as stored; no case or whitespace normalization is applied.
+- Wave categories are grouped by trimming surrounding whitespace and uppercasing only. Unknown labels keep that transformed spelling; no semantic mappings or aliases are applied. Original source `wave` values remain unchanged. Species IDs remain exact.
 - Only fully identical duplicate rows are collapsed. Conflicting duplicate-key groups are excluded from metrics and reported; no conflicting values are selected or aggregated.
 - `reported_detection` values `1` and `true` count as positive; `0` and `false` count as negative. Other values are classified as missing or invalid.
 - `event_count` is kept separate. Only finite nonnegative integer values are summed; negative, missing, and invalid values are excluded and counted.
@@ -18,6 +18,29 @@
 - `surveys.csv`: 5,864 source rows. survey_id: text, site_id: text, wave: text, replicate: integer-like numeric, modality: text, scheduled_minutes: integer-like numeric, active_minutes: integer-like numeric, noise_index: numeric, obstruction_index: numeric, rain_index: numeric, firmware: text, time_of_day: text
 - `detector_outputs.csv`: 58,637 source rows. survey_id: text, species_id: text, reported_detection: mixed numeric/text, model_score: mixed numeric/text, event_count: integer-like numeric
 - Numeric-field parse checks: surveys.csv: no parse failures; detector_outputs.csv: model_score=263. Percent-suffixed `model_score` values remain text and are not converted.
+
+## Wave-label normalization
+
+The map below lists every distinct original `wave` value in `surveys.csv`; original labels are JSON-quoted so whitespace is visible. Counts are raw source-row counts.
+
+| original label (JSON-quoted) | normalized label | source rows |
+| --- | --- | --- |
+| `" W0 "` | W0 | 3 |
+| `" W1 "` | W1 | 4 |
+| `" W2 "` | W2 | 6 |
+| `" W3 "` | W3 | 12 |
+| `"W0"` | W0 | 1443 |
+| `"W0 "` | W0 | 9 |
+| `"W1"` | W1 | 1448 |
+| `"W1 "` | W1 | 9 |
+| `"W2"` | W2 | 1450 |
+| `"W2 "` | W2 | 8 |
+| `"W3"` | W3 | 1435 |
+| `"W3 "` | W3 | 9 |
+| `"w0"` | W0 | 9 |
+| `"w1"` | W1 | 7 |
+| `"w2"` | W2 | 5 |
+| `"w3"` | W3 | 7 |
 
 ## Duplicate handling
 
@@ -43,22 +66,10 @@
 
 | wave | survey_count | qualified_active_monitoring_minutes | qualified_active_monitoring_hours | matched_detector_key_count | positive_reported_detection_keys | negative_reported_detection_keys | missing_reported_detection_keys | invalid_reported_detection_keys | event_count_sum | positive_flag_rate_per_active_hour | event_count_rate_per_active_hour |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| W3 | 1413 | 102479.0 | 1707.9833333333333 | 13747 | 1690 | 10334 | 1723 | 0 | 6124.0 | 0.9876714089394644 | 3.5734129534242243 |
-| W2 | 1421 | 105514.0 | 1758.5666666666666 | 13766 | 1996 | 10244 | 1526 | 0 | 7331.0 | 1.1408740707802063 | 4.200991812232351 |
-| W0 | 1419 | 150563.0 | 2509.383333333333 | 13803 | 2246 | 10956 | 601 | 0 | 8859.0 | 0.8920441496332121 | 3.5187311708839384 |
-| W1 | 1420 | 152464.0 | 2541.0666666666666 | 13827 | 2001 | 11159 | 667 | 0 | 7885.0 | 0.7876152096716275 | 3.107369429038822 |
-|  W0  | 3 | 188.0 | 3.1333333333333333 | 30 | 1 | 8 | 21 | 0 | 2.0 | 0.3191489361702128 | 0.6382978723404256 |
-| W0  | 9 | 1013.0 | 16.883333333333333 | 89 | 13 | 76 | 0 | 0 | 44.0 | 0.7107601184600197 | 2.309970384995064 |
-| W3  | 9 | 1097.0 | 18.283333333333335 | 89 | 18 | 71 | 0 | 0 | 67.0 | 0.9845031905195988 | 3.664539653600729 |
-| w1 | 7 | 585.0 | 9.75 | 70 | 16 | 53 | 1 | 0 | 68.0 | 1.641025641025641 | 6.9743589743589745 |
-| W1  | 9 | 942.0 | 15.7 | 80 | 8 | 72 | 0 | 0 | 29.0 | 0.5399325084364455 | 1.9572553430821147 |
-| W2  | 8 | 412.0 | 6.866666666666666 | 80 | 9 | 51 | 20 | 0 | 32.0 | 1.3106796116504855 | 4.660194174757282 |
-|  W3  | 12 | 1194.0 | 19.9 | 119 | 10 | 108 | 1 | 0 | 51.0 | 0.5025125628140704 | 2.562814070351759 |
-| w2 | 5 | 465.0 | 7.75 | 50 | 7 | 43 | 0 | 0 | 24.0 | 0.9032258064516129 | 3.096774193548387 |
-| w0 | 9 | 1200.0 | 20.0 | 68 | 15 | 53 | 0 | 0 | 59.0 | 0.8538899430740038 | 3.358633776091082 |
-| w3 | 6 | 709.0 | 11.816666666666666 | 60 | 4 | 56 | 0 | 0 | 18.0 | 0.33850493653032443 | 1.5232722143864599 |
-|  W1  | 4 | 460.0 | 7.666666666666667 | 39 | 5 | 33 | 1 | 0 | 18.0 | 0.6521739130434783 | 2.3478260869565215 |
-|  W2  | 6 | 423.0 | 7.05 | 60 | 14 | 44 | 2 | 0 | 57.0 | 1.9858156028368794 | 8.085106382978724 |
+| W3 | 1440 | 105479.0 | 1757.9833333333333 | 14015 | 1722 | 10569 | 1724 | 0 | 6260.0 | 0.977656581562599 | 3.5488300191076076 |
+| W2 | 1440 | 106814.0 | 1780.2333333333333 | 13956 | 2026 | 10382 | 1548 | 0 | 7444.0 | 1.143899109282366 | 4.213581295884369 |
+| W0 | 1440 | 152964.0 | 2549.4 | 13990 | 2275 | 11093 | 622 | 0 | 8964.0 | 0.8898381205213678 | 3.505858400367273 |
+| W1 | 1440 | 154451.0 | 2574.1833333333334 | 14016 | 2030 | 11317 | 669 | 0 | 8000.0 | 0.7890382898261463 | 3.1132149797783497 |
 
 ## Overall environmental summary
 

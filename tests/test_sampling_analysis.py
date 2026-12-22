@@ -11,6 +11,7 @@ from sampling_analysis import (
     DETECTOR_COLUMNS,
     SURVEY_COLUMNS,
     analyze_frames,
+    render_report,
     run_analysis,
 )
 
@@ -293,6 +294,59 @@ class SamplingAnalysisTests(unittest.TestCase):
         self.assertTrue(
             pd.isna(wave_two["positive_flag_rate_per_active_hour"])
         )
+
+    def test_wave_labels_normalize_case_and_whitespace_without_mutation(self):
+        """Group equivalent wave spellings while preserving source and unknown labels."""
+        original_labels = ["w0", " W0 ", "W0 ", "W0", "unknown-label "]
+        surveys, detectors = _frames(
+            [
+                _survey("S1", original_labels[0]),
+                _survey("S2", original_labels[1]),
+                _survey("S3", original_labels[2]),
+                _survey("S4", original_labels[3]),
+                _survey("S5", original_labels[4]),
+            ],
+            [
+                _detector("S1", "SP01", "1", "1"),
+                _detector("S2", "SP01", "1", "1"),
+                _detector("S3", "SP01", "1", "1"),
+                _detector("S4", "SP01", "1", "1"),
+                _detector("S5", "SP01", "1", "1"),
+            ],
+        )
+
+        result = analyze_frames(surveys, detectors)
+
+        self.assertEqual(surveys["wave"].tolist(), original_labels)
+        expected_waves = {"W0", "UNKNOWN-LABEL"}
+        self.assertEqual(set(result.wave_summary["wave"]), expected_waves)
+        self.assertEqual(set(result.species_wave_summary["wave"]), expected_waves)
+        environmental_waves = result.environmental_analysis.loc[
+            result.environmental_analysis["scope"] == "wave", "wave"
+        ]
+        self.assertEqual(set(environmental_waves), expected_waves)
+        self.assertEqual(_wave_row(result, "W0")["survey_count"], 4)
+
+        mapping = {
+            entry["original_label"]: (
+                entry["normalized_label"],
+                entry["source_row_count"],
+            )
+            for entry in result.metadata["wave_label_mapping"]
+        }
+        self.assertEqual(
+            mapping,
+            {
+                "w0": ("W0", 1),
+                " W0 ": ("W0", 1),
+                "W0 ": ("W0", 1),
+                "W0": ("W0", 1),
+                "unknown-label ": ("UNKNOWN-LABEL", 1),
+            },
+        )
+        report = render_report(result)
+        self.assertIn('`" W0 "`', report)
+        self.assertIn('`"unknown-label "`', report)
 
     def test_wave_species_and_environmental_partitions(self):
         """Keep wave/species partitions exact and correlate only qualified rates."""
