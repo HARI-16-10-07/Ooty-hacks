@@ -1,0 +1,7 @@
+Dataset name,Total records,Missing values,Duplicate records,Invalid numeric values,Inconsistent categories
+detector_outputs.csv,58637,14771,1037,263,0
+habitat_by_wave.csv,492,45,12,0,0
+reference_occupancy.csv,2400,0,0,0,0
+sites.csv,120,0,0,0,0
+species.csv,10,0,0,0,0
+surveys.csv,5864,485,104,0,276

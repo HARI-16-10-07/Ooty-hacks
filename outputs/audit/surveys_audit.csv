@@ -1,0 +1,929 @@
+record_identifier,column_name,original_value,proposed_corrected_value,reason,correction_status
+surveys.csv:row:36,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:40,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:74,active_minutes,,,missing value,detected
+surveys.csv:row:80,noise_index,NA,,missing value,detected
+surveys.csv:row:100,noise_index,NA,,missing value,detected
+surveys.csv:row:133,obstruction_index,NA,,missing value,detected
+surveys.csv:row:137,obstruction_index,,,missing value,detected
+surveys.csv:row:149,active_minutes,NA,,missing value,detected
+surveys.csv:row:151,rain_index,,,missing value,detected
+surveys.csv:row:191,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:195,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:197,noise_index,NA,,missing value,detected
+surveys.csv:row:215,obstruction_index,,,missing value,detected
+surveys.csv:row:218,rain_index,NA,,missing value,detected
+surveys.csv:row:225,rain_index,,,missing value,detected
+surveys.csv:row:243,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:277,obstruction_index,,,missing value,detected
+surveys.csv:row:283,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:288,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:291,obstruction_index,NA,,missing value,detected
+surveys.csv:row:320,noise_index,,,missing value,detected
+surveys.csv:row:332,noise_index,,,missing value,detected
+surveys.csv:row:340,noise_index,NULL,,missing value,detected
+surveys.csv:row:344,obstruction_index,NA,,missing value,detected
+surveys.csv:row:373,noise_index,,,missing value,detected
+surveys.csv:row:378,noise_index,NULL,,missing value,detected
+surveys.csv:row:384,noise_index,,,missing value,detected
+surveys.csv:row:388,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:442,noise_index,,,missing value,detected
+surveys.csv:row:452,noise_index,NA,,missing value,detected
+surveys.csv:row:453,active_minutes,,,missing value,detected
+surveys.csv:row:455,noise_index,NULL,,missing value,detected
+surveys.csv:row:490,noise_index,NULL,,missing value,detected
+surveys.csv:row:508,noise_index,NA,,missing value,detected
+surveys.csv:row:518,obstruction_index,,,missing value,detected
+surveys.csv:row:525,obstruction_index,NA,,missing value,detected
+surveys.csv:row:552,active_minutes,NA,,missing value,detected
+surveys.csv:row:556,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:585,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:621,rain_index,NULL,,missing value,detected
+surveys.csv:row:646,obstruction_index,NA,,missing value,detected
+surveys.csv:row:648,noise_index,,,missing value,detected
+surveys.csv:row:648,rain_index,,,missing value,detected
+surveys.csv:row:652,obstruction_index,NA,,missing value,detected
+surveys.csv:row:653,rain_index,,,missing value,detected
+surveys.csv:row:662,noise_index,,,missing value,detected
+surveys.csv:row:729,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:731,noise_index,,,missing value,detected
+surveys.csv:row:733,rain_index,,,missing value,detected
+surveys.csv:row:737,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:746,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:777,obstruction_index,NA,,missing value,detected
+surveys.csv:row:801,noise_index,,,missing value,detected
+surveys.csv:row:803,obstruction_index,NA,,missing value,detected
+surveys.csv:row:819,rain_index,NULL,,missing value,detected
+surveys.csv:row:824,obstruction_index,,,missing value,detected
+surveys.csv:row:830,noise_index,NULL,,missing value,detected
+surveys.csv:row:833,obstruction_index,,,missing value,detected
+surveys.csv:row:840,noise_index,NA,,missing value,detected
+surveys.csv:row:840,obstruction_index,,,missing value,detected
+surveys.csv:row:848,noise_index,,,missing value,detected
+surveys.csv:row:882,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:896,noise_index,,,missing value,detected
+surveys.csv:row:899,rain_index,,,missing value,detected
+surveys.csv:row:906,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:909,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:914,active_minutes,NA,,missing value,detected
+surveys.csv:row:916,rain_index,NULL,,missing value,detected
+surveys.csv:row:934,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:935,obstruction_index,NA,,missing value,detected
+surveys.csv:row:945,noise_index,NULL,,missing value,detected
+surveys.csv:row:951,obstruction_index,NA,,missing value,detected
+surveys.csv:row:964,rain_index,,,missing value,detected
+surveys.csv:row:975,noise_index,NA,,missing value,detected
+surveys.csv:row:977,noise_index,,,missing value,detected
+surveys.csv:row:1004,obstruction_index,,,missing value,detected
+surveys.csv:row:1014,rain_index,NULL,,missing value,detected
+surveys.csv:row:1015,obstruction_index,,,missing value,detected
+surveys.csv:row:1045,obstruction_index,,,missing value,detected
+surveys.csv:row:1065,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1083,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1097,noise_index,,,missing value,detected
+surveys.csv:row:1106,noise_index,NA,,missing value,detected
+surveys.csv:row:1109,rain_index,NULL,,missing value,detected
+surveys.csv:row:1121,rain_index,,,missing value,detected
+surveys.csv:row:1122,rain_index,NULL,,missing value,detected
+surveys.csv:row:1129,obstruction_index,,,missing value,detected
+surveys.csv:row:1136,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1149,rain_index,NULL,,missing value,detected
+surveys.csv:row:1179,noise_index,NULL,,missing value,detected
+surveys.csv:row:1180,noise_index,NULL,,missing value,detected
+surveys.csv:row:1195,rain_index,NA,,missing value,detected
+surveys.csv:row:1249,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1273,active_minutes,,,missing value,detected
+surveys.csv:row:1278,rain_index,NA,,missing value,detected
+surveys.csv:row:1290,rain_index,,,missing value,detected
+surveys.csv:row:1291,rain_index,NA,,missing value,detected
+surveys.csv:row:1297,active_minutes,NA,,missing value,detected
+surveys.csv:row:1298,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1301,rain_index,NULL,,missing value,detected
+surveys.csv:row:1304,rain_index,,,missing value,detected
+surveys.csv:row:1313,noise_index,NULL,,missing value,detected
+surveys.csv:row:1328,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1331,rain_index,,,missing value,detected
+surveys.csv:row:1347,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1375,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1394,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1395,obstruction_index,,,missing value,detected
+surveys.csv:row:1409,rain_index,NULL,,missing value,detected
+surveys.csv:row:1418,rain_index,NA,,missing value,detected
+surveys.csv:row:1427,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1455,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1462,rain_index,NA,,missing value,detected
+surveys.csv:row:1483,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1514,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:1518,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1521,noise_index,,,missing value,detected
+surveys.csv:row:1522,obstruction_index,,,missing value,detected
+surveys.csv:row:1530,noise_index,,,missing value,detected
+surveys.csv:row:1536,noise_index,NA,,missing value,detected
+surveys.csv:row:1562,noise_index,NA,,missing value,detected
+surveys.csv:row:1579,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1611,noise_index,NA,,missing value,detected
+surveys.csv:row:1625,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1633,active_minutes,,,missing value,detected
+surveys.csv:row:1636,rain_index,NULL,,missing value,detected
+surveys.csv:row:1637,rain_index,NULL,,missing value,detected
+surveys.csv:row:1642,active_minutes,NA,,missing value,detected
+surveys.csv:row:1661,noise_index,NA,,missing value,detected
+surveys.csv:row:1662,rain_index,NA,,missing value,detected
+surveys.csv:row:1693,noise_index,NULL,,missing value,detected
+surveys.csv:row:1694,rain_index,NA,,missing value,detected
+surveys.csv:row:1718,active_minutes,NA,,missing value,detected
+surveys.csv:row:1739,rain_index,NULL,,missing value,detected
+surveys.csv:row:1754,obstruction_index,,,missing value,detected
+surveys.csv:row:1771,rain_index,NA,,missing value,detected
+surveys.csv:row:1772,obstruction_index,,,missing value,detected
+surveys.csv:row:1772,rain_index,NULL,,missing value,detected
+surveys.csv:row:1795,noise_index,NA,,missing value,detected
+surveys.csv:row:1802,noise_index,,,missing value,detected
+surveys.csv:row:1805,rain_index,NULL,,missing value,detected
+surveys.csv:row:1810,noise_index,NA,,missing value,detected
+surveys.csv:row:1827,rain_index,,,missing value,detected
+surveys.csv:row:1845,rain_index,,,missing value,detected
+surveys.csv:row:1846,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1854,noise_index,NULL,,missing value,detected
+surveys.csv:row:1865,rain_index,NULL,,missing value,detected
+surveys.csv:row:1897,rain_index,,,missing value,detected
+surveys.csv:row:1903,active_minutes,NA,,missing value,detected
+surveys.csv:row:1920,rain_index,NA,,missing value,detected
+surveys.csv:row:1929,noise_index,NA,,missing value,detected
+surveys.csv:row:1929,rain_index,,,missing value,detected
+surveys.csv:row:1945,obstruction_index,NA,,missing value,detected
+surveys.csv:row:1947,noise_index,NULL,,missing value,detected
+surveys.csv:row:1958,rain_index,NA,,missing value,detected
+surveys.csv:row:1978,rain_index,NULL,,missing value,detected
+surveys.csv:row:2015,rain_index,,,missing value,detected
+surveys.csv:row:2017,noise_index,,,missing value,detected
+surveys.csv:row:2026,active_minutes,NA,,missing value,detected
+surveys.csv:row:2029,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2053,rain_index,,,missing value,detected
+surveys.csv:row:2058,noise_index,NULL,,missing value,detected
+surveys.csv:row:2086,active_minutes,,,missing value,detected
+surveys.csv:row:2097,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2134,noise_index,NULL,,missing value,detected
+surveys.csv:row:2147,active_minutes,,,missing value,detected
+surveys.csv:row:2148,noise_index,NULL,,missing value,detected
+surveys.csv:row:2157,rain_index,NA,,missing value,detected
+surveys.csv:row:2159,noise_index,NULL,,missing value,detected
+surveys.csv:row:2162,noise_index,NA,,missing value,detected
+surveys.csv:row:2175,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2206,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2213,rain_index,NA,,missing value,detected
+surveys.csv:row:2221,noise_index,NA,,missing value,detected
+surveys.csv:row:2222,rain_index,NA,,missing value,detected
+surveys.csv:row:2232,rain_index,NA,,missing value,detected
+surveys.csv:row:2268,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2276,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2283,active_minutes,NA,,missing value,detected
+surveys.csv:row:2294,noise_index,NA,,missing value,detected
+surveys.csv:row:2314,noise_index,,,missing value,detected
+surveys.csv:row:2330,obstruction_index,,,missing value,detected
+surveys.csv:row:2331,rain_index,NA,,missing value,detected
+surveys.csv:row:2335,noise_index,NULL,,missing value,detected
+surveys.csv:row:2351,rain_index,NA,,missing value,detected
+surveys.csv:row:2364,noise_index,NA,,missing value,detected
+surveys.csv:row:2365,rain_index,NA,,missing value,detected
+surveys.csv:row:2377,rain_index,NA,,missing value,detected
+surveys.csv:row:2412,rain_index,,,missing value,detected
+surveys.csv:row:2417,active_minutes,,,missing value,detected
+surveys.csv:row:2421,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2428,active_minutes,NA,,missing value,detected
+surveys.csv:row:2461,rain_index,,,missing value,detected
+surveys.csv:row:2473,obstruction_index,,,missing value,detected
+surveys.csv:row:2479,noise_index,NULL,,missing value,detected
+surveys.csv:row:2487,noise_index,NA,,missing value,detected
+surveys.csv:row:2497,noise_index,NA,,missing value,detected
+surveys.csv:row:2504,rain_index,NULL,,missing value,detected
+surveys.csv:row:2513,rain_index,,,missing value,detected
+surveys.csv:row:2548,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2555,noise_index,NA,,missing value,detected
+surveys.csv:row:2569,noise_index,NA,,missing value,detected
+surveys.csv:row:2607,rain_index,,,missing value,detected
+surveys.csv:row:2616,rain_index,,,missing value,detected
+surveys.csv:row:2623,rain_index,NA,,missing value,detected
+surveys.csv:row:2629,noise_index,,,missing value,detected
+surveys.csv:row:2639,noise_index,NULL,,missing value,detected
+surveys.csv:row:2654,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2658,noise_index,,,missing value,detected
+surveys.csv:row:2664,noise_index,,,missing value,detected
+surveys.csv:row:2675,noise_index,NA,,missing value,detected
+surveys.csv:row:2701,noise_index,,,missing value,detected
+surveys.csv:row:2711,rain_index,,,missing value,detected
+surveys.csv:row:2724,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2726,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2738,active_minutes,NA,,missing value,detected
+surveys.csv:row:2742,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2749,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2752,rain_index,NULL,,missing value,detected
+surveys.csv:row:2804,rain_index,NA,,missing value,detected
+surveys.csv:row:2805,rain_index,,,missing value,detected
+surveys.csv:row:2819,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2833,obstruction_index,,,missing value,detected
+surveys.csv:row:2843,noise_index,NULL,,missing value,detected
+surveys.csv:row:2847,noise_index,,,missing value,detected
+surveys.csv:row:2855,rain_index,,,missing value,detected
+surveys.csv:row:2857,rain_index,,,missing value,detected
+surveys.csv:row:2859,rain_index,NULL,,missing value,detected
+surveys.csv:row:2861,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2870,rain_index,NULL,,missing value,detected
+surveys.csv:row:2882,rain_index,NA,,missing value,detected
+surveys.csv:row:2892,obstruction_index,,,missing value,detected
+surveys.csv:row:2900,rain_index,,,missing value,detected
+surveys.csv:row:2916,obstruction_index,NA,,missing value,detected
+surveys.csv:row:2920,noise_index,NA,,missing value,detected
+surveys.csv:row:2927,noise_index,,,missing value,detected
+surveys.csv:row:2928,rain_index,NULL,,missing value,detected
+surveys.csv:row:2934,rain_index,NULL,,missing value,detected
+surveys.csv:row:2951,rain_index,,,missing value,detected
+surveys.csv:row:2954,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:2981,rain_index,NA,,missing value,detected
+surveys.csv:row:3004,noise_index,,,missing value,detected
+surveys.csv:row:3019,noise_index,NA,,missing value,detected
+surveys.csv:row:3035,rain_index,NA,,missing value,detected
+surveys.csv:row:3072,rain_index,NULL,,missing value,detected
+surveys.csv:row:3086,noise_index,NULL,,missing value,detected
+surveys.csv:row:3093,active_minutes,NA,,missing value,detected
+surveys.csv:row:3099,rain_index,NA,,missing value,detected
+surveys.csv:row:3105,rain_index,,,missing value,detected
+surveys.csv:row:3112,noise_index,NULL,,missing value,detected
+surveys.csv:row:3135,rain_index,,,missing value,detected
+surveys.csv:row:3141,noise_index,NULL,,missing value,detected
+surveys.csv:row:3149,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3149,rain_index,NA,,missing value,detected
+surveys.csv:row:3150,rain_index,NA,,missing value,detected
+surveys.csv:row:3158,rain_index,,,missing value,detected
+surveys.csv:row:3160,rain_index,NA,,missing value,detected
+surveys.csv:row:3172,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3181,rain_index,NULL,,missing value,detected
+surveys.csv:row:3197,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3198,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3209,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3222,rain_index,NA,,missing value,detected
+surveys.csv:row:3225,rain_index,NA,,missing value,detected
+surveys.csv:row:3230,rain_index,NA,,missing value,detected
+surveys.csv:row:3262,active_minutes,NA,,missing value,detected
+surveys.csv:row:3287,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3290,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3291,active_minutes,NA,,missing value,detected
+surveys.csv:row:3302,noise_index,NULL,,missing value,detected
+surveys.csv:row:3304,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3319,obstruction_index,,,missing value,detected
+surveys.csv:row:3319,rain_index,NA,,missing value,detected
+surveys.csv:row:3324,active_minutes,,,missing value,detected
+surveys.csv:row:3324,rain_index,NA,,missing value,detected
+surveys.csv:row:3333,obstruction_index,,,missing value,detected
+surveys.csv:row:3334,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3344,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3377,noise_index,NA,,missing value,detected
+surveys.csv:row:3384,noise_index,NULL,,missing value,detected
+surveys.csv:row:3414,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3437,obstruction_index,,,missing value,detected
+surveys.csv:row:3447,noise_index,NA,,missing value,detected
+surveys.csv:row:3462,active_minutes,NA,,missing value,detected
+surveys.csv:row:3473,rain_index,NA,,missing value,detected
+surveys.csv:row:3479,noise_index,,,missing value,detected
+surveys.csv:row:3485,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3487,active_minutes,NA,,missing value,detected
+surveys.csv:row:3515,obstruction_index,,,missing value,detected
+surveys.csv:row:3517,noise_index,,,missing value,detected
+surveys.csv:row:3519,rain_index,,,missing value,detected
+surveys.csv:row:3533,active_minutes,,,missing value,detected
+surveys.csv:row:3550,active_minutes,,,missing value,detected
+surveys.csv:row:3564,rain_index,NULL,,missing value,detected
+surveys.csv:row:3581,rain_index,NA,,missing value,detected
+surveys.csv:row:3590,noise_index,NULL,,missing value,detected
+surveys.csv:row:3594,obstruction_index,,,missing value,detected
+surveys.csv:row:3625,active_minutes,NA,,missing value,detected
+surveys.csv:row:3657,noise_index,NULL,,missing value,detected
+surveys.csv:row:3666,active_minutes,NA,,missing value,detected
+surveys.csv:row:3700,noise_index,,,missing value,detected
+surveys.csv:row:3706,rain_index,NULL,,missing value,detected
+surveys.csv:row:3711,rain_index,NULL,,missing value,detected
+surveys.csv:row:3721,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3761,rain_index,NA,,missing value,detected
+surveys.csv:row:3789,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3838,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3849,noise_index,NULL,,missing value,detected
+surveys.csv:row:3871,active_minutes,NA,,missing value,detected
+surveys.csv:row:3877,noise_index,NA,,missing value,detected
+surveys.csv:row:3886,rain_index,NA,,missing value,detected
+surveys.csv:row:3891,rain_index,,,missing value,detected
+surveys.csv:row:3894,obstruction_index,,,missing value,detected
+surveys.csv:row:3895,noise_index,,,missing value,detected
+surveys.csv:row:3914,active_minutes,,,missing value,detected
+surveys.csv:row:3918,noise_index,NULL,,missing value,detected
+surveys.csv:row:3920,noise_index,,,missing value,detected
+surveys.csv:row:3934,noise_index,NULL,,missing value,detected
+surveys.csv:row:3934,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:3936,noise_index,NULL,,missing value,detected
+surveys.csv:row:3943,active_minutes,NA,,missing value,detected
+surveys.csv:row:3964,rain_index,,,missing value,detected
+surveys.csv:row:3968,rain_index,,,missing value,detected
+surveys.csv:row:3983,rain_index,NULL,,missing value,detected
+surveys.csv:row:3984,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3985,obstruction_index,NA,,missing value,detected
+surveys.csv:row:3999,noise_index,NA,,missing value,detected
+surveys.csv:row:4005,obstruction_index,,,missing value,detected
+surveys.csv:row:4032,rain_index,NULL,,missing value,detected
+surveys.csv:row:4051,active_minutes,,,missing value,detected
+surveys.csv:row:4053,rain_index,NULL,,missing value,detected
+surveys.csv:row:4067,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4080,noise_index,,,missing value,detected
+surveys.csv:row:4080,obstruction_index,,,missing value,detected
+surveys.csv:row:4094,rain_index,NULL,,missing value,detected
+surveys.csv:row:4098,rain_index,NA,,missing value,detected
+surveys.csv:row:4103,noise_index,,,missing value,detected
+surveys.csv:row:4108,noise_index,NA,,missing value,detected
+surveys.csv:row:4121,noise_index,NA,,missing value,detected
+surveys.csv:row:4124,noise_index,NULL,,missing value,detected
+surveys.csv:row:4126,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4134,obstruction_index,,,missing value,detected
+surveys.csv:row:4147,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4155,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4170,noise_index,NULL,,missing value,detected
+surveys.csv:row:4173,noise_index,NULL,,missing value,detected
+surveys.csv:row:4230,rain_index,NA,,missing value,detected
+surveys.csv:row:4233,active_minutes,NA,,missing value,detected
+surveys.csv:row:4252,rain_index,NULL,,missing value,detected
+surveys.csv:row:4271,noise_index,,,missing value,detected
+surveys.csv:row:4274,rain_index,NA,,missing value,detected
+surveys.csv:row:4289,obstruction_index,,,missing value,detected
+surveys.csv:row:4314,active_minutes,NA,,missing value,detected
+surveys.csv:row:4326,rain_index,,,missing value,detected
+surveys.csv:row:4330,rain_index,NULL,,missing value,detected
+surveys.csv:row:4349,obstruction_index,,,missing value,detected
+surveys.csv:row:4350,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4372,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4379,rain_index,NULL,,missing value,detected
+surveys.csv:row:4391,noise_index,,,missing value,detected
+surveys.csv:row:4392,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4395,active_minutes,,,missing value,detected
+surveys.csv:row:4399,obstruction_index,,,missing value,detected
+surveys.csv:row:4418,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4429,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4438,rain_index,NA,,missing value,detected
+surveys.csv:row:4443,rain_index,,,missing value,detected
+surveys.csv:row:4448,noise_index,,,missing value,detected
+surveys.csv:row:4459,noise_index,,,missing value,detected
+surveys.csv:row:4497,rain_index,,,missing value,detected
+surveys.csv:row:4506,rain_index,,,missing value,detected
+surveys.csv:row:4510,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4536,noise_index,,,missing value,detected
+surveys.csv:row:4577,rain_index,NA,,missing value,detected
+surveys.csv:row:4581,rain_index,,,missing value,detected
+surveys.csv:row:4582,noise_index,NA,,missing value,detected
+surveys.csv:row:4589,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4595,rain_index,,,missing value,detected
+surveys.csv:row:4611,active_minutes,NA,,missing value,detected
+surveys.csv:row:4615,noise_index,NULL,,missing value,detected
+surveys.csv:row:4615,rain_index,NA,,missing value,detected
+surveys.csv:row:4617,noise_index,,,missing value,detected
+surveys.csv:row:4631,active_minutes,NA,,missing value,detected
+surveys.csv:row:4635,active_minutes,,,missing value,detected
+surveys.csv:row:4636,noise_index,NA,,missing value,detected
+surveys.csv:row:4663,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4663,rain_index,NULL,,missing value,detected
+surveys.csv:row:4681,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4689,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4695,rain_index,NA,,missing value,detected
+surveys.csv:row:4700,active_minutes,NA,,missing value,detected
+surveys.csv:row:4700,noise_index,,,missing value,detected
+surveys.csv:row:4702,noise_index,NULL,,missing value,detected
+surveys.csv:row:4703,active_minutes,,,missing value,detected
+surveys.csv:row:4708,rain_index,NULL,,missing value,detected
+surveys.csv:row:4710,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4717,active_minutes,,,missing value,detected
+surveys.csv:row:4719,noise_index,,,missing value,detected
+surveys.csv:row:4730,noise_index,NULL,,missing value,detected
+surveys.csv:row:4750,active_minutes,,,missing value,detected
+surveys.csv:row:4774,noise_index,,,missing value,detected
+surveys.csv:row:4779,rain_index,,,missing value,detected
+surveys.csv:row:4783,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4792,noise_index,NULL,,missing value,detected
+surveys.csv:row:4793,rain_index,NULL,,missing value,detected
+surveys.csv:row:4798,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4799,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4819,rain_index,NA,,missing value,detected
+surveys.csv:row:4831,obstruction_index,NA,,missing value,detected
+surveys.csv:row:4849,rain_index,,,missing value,detected
+surveys.csv:row:4854,noise_index,NA,,missing value,detected
+surveys.csv:row:4872,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4876,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:4889,rain_index,NA,,missing value,detected
+surveys.csv:row:4912,obstruction_index,,,missing value,detected
+surveys.csv:row:4923,obstruction_index,,,missing value,detected
+surveys.csv:row:4951,obstruction_index,,,missing value,detected
+surveys.csv:row:4962,noise_index,NULL,,missing value,detected
+surveys.csv:row:4964,rain_index,,,missing value,detected
+surveys.csv:row:4975,rain_index,,,missing value,detected
+surveys.csv:row:4977,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5002,active_minutes,NA,,missing value,detected
+surveys.csv:row:5028,noise_index,NA,,missing value,detected
+surveys.csv:row:5034,noise_index,NA,,missing value,detected
+surveys.csv:row:5047,rain_index,NULL,,missing value,detected
+surveys.csv:row:5074,active_minutes,NA,,missing value,detected
+surveys.csv:row:5075,obstruction_index,,,missing value,detected
+surveys.csv:row:5080,rain_index,NA,,missing value,detected
+surveys.csv:row:5113,rain_index,NA,,missing value,detected
+surveys.csv:row:5116,rain_index,NULL,,missing value,detected
+surveys.csv:row:5139,rain_index,NULL,,missing value,detected
+surveys.csv:row:5141,obstruction_index,NULL,,missing value,detected
+surveys.csv:row:5160,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5169,active_minutes,,,missing value,detected
+surveys.csv:row:5171,active_minutes,NA,,missing value,detected
+surveys.csv:row:5181,rain_index,,,missing value,detected
+surveys.csv:row:5185,active_minutes,,,missing value,detected
+surveys.csv:row:5192,obstruction_index,,,missing value,detected
+surveys.csv:row:5196,obstruction_index,,,missing value,detected
+surveys.csv:row:5210,active_minutes,NA,,missing value,detected
+surveys.csv:row:5223,active_minutes,NA,,missing value,detected
+surveys.csv:row:5231,rain_index,NULL,,missing value,detected
+surveys.csv:row:5233,active_minutes,NA,,missing value,detected
+surveys.csv:row:5234,rain_index,NULL,,missing value,detected
+surveys.csv:row:5236,noise_index,NA,,missing value,detected
+surveys.csv:row:5252,rain_index,NA,,missing value,detected
+surveys.csv:row:5268,noise_index,NA,,missing value,detected
+surveys.csv:row:5280,active_minutes,NA,,missing value,detected
+surveys.csv:row:5288,obstruction_index,,,missing value,detected
+surveys.csv:row:5294,noise_index,,,missing value,detected
+surveys.csv:row:5305,noise_index,NA,,missing value,detected
+surveys.csv:row:5330,rain_index,NULL,,missing value,detected
+surveys.csv:row:5336,rain_index,NA,,missing value,detected
+surveys.csv:row:5338,noise_index,,,missing value,detected
+surveys.csv:row:5343,noise_index,NA,,missing value,detected
+surveys.csv:row:5358,rain_index,NA,,missing value,detected
+surveys.csv:row:5378,noise_index,,,missing value,detected
+surveys.csv:row:5384,active_minutes,,,missing value,detected
+surveys.csv:row:5393,active_minutes,,,missing value,detected
+surveys.csv:row:5403,noise_index,NA,,missing value,detected
+surveys.csv:row:5436,obstruction_index,,,missing value,detected
+surveys.csv:row:5442,noise_index,NA,,missing value,detected
+surveys.csv:row:5443,obstruction_index,,,missing value,detected
+surveys.csv:row:5478,obstruction_index,,,missing value,detected
+surveys.csv:row:5577,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5593,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5599,noise_index,,,missing value,detected
+surveys.csv:row:5600,obstruction_index,,,missing value,detected
+surveys.csv:row:5655,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5659,obstruction_index,,,missing value,detected
+surveys.csv:row:5661,noise_index,NULL,,missing value,detected
+surveys.csv:row:5704,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5707,noise_index,NA,,missing value,detected
+surveys.csv:row:5715,noise_index,NA,,missing value,detected
+surveys.csv:row:5747,obstruction_index,,,missing value,detected
+surveys.csv:row:5757,obstruction_index,,,missing value,detected
+surveys.csv:row:5762,active_minutes,NA,,missing value,detected
+surveys.csv:row:5762,rain_index,,,missing value,detected
+surveys.csv:row:5765,active_minutes,NA,,missing value,detected
+surveys.csv:row:5787,active_minutes,,,missing value,detected
+surveys.csv:row:5787,rain_index,NULL,,missing value,detected
+surveys.csv:row:5792,rain_index,NA,,missing value,detected
+surveys.csv:row:5812,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5821,obstruction_index,NA,,missing value,detected
+surveys.csv:row:5831,active_minutes,,,missing value,detected
+surveys.csv:row:385,__record__,"[""SITE-033-W3-V08""]",,duplicate key matches record 'surveys.csv:row:2',detected
+surveys.csv:row:521,__record__,"[""SITE-114-W1-V10""]",,duplicate key matches record 'surveys.csv:row:67',detected
+surveys.csv:row:627,__record__,"[""SITE-087-W1-V09""]",,duplicate key matches record 'surveys.csv:row:175',detected
+surveys.csv:row:725,__record__,"[""SITE-120-W2-V08""]",,duplicate key matches record 'surveys.csv:row:350',detected
+surveys.csv:row:874,__record__,"[""SITE-013-W0-V08""]",,duplicate key matches record 'surveys.csv:row:837',detected
+surveys.csv:row:1386,__record__,"[""SITE-034-W3-V12""]",,duplicate key matches record 'surveys.csv:row:920',detected
+surveys.csv:row:1640,__record__,"[""SITE-015-W3-V03""]",,duplicate key matches record 'surveys.csv:row:600',detected
+surveys.csv:row:1750,__record__,"[""SITE-003-W3-V08""]",,duplicate key matches record 'surveys.csv:row:333',detected
+surveys.csv:row:1768,__record__,"[""SITE-110-W3-V06""]",,duplicate key matches record 'surveys.csv:row:660',detected
+surveys.csv:row:1975,__record__,"[""SITE-011-W1-V10""]",,duplicate key matches record 'surveys.csv:row:362',detected
+surveys.csv:row:2005,__record__,"[""SITE-117-W2-V01""]",,duplicate key matches record 'surveys.csv:row:1657',detected
+surveys.csv:row:2036,__record__,"[""SITE-092-W1-V09""]",,duplicate key matches record 'surveys.csv:row:1759',detected
+surveys.csv:row:2107,__record__,"[""SITE-089-W1-V07""]",,duplicate key matches record 'surveys.csv:row:762',detected
+surveys.csv:row:2135,__record__,"[""SITE-038-W3-V02""]",,duplicate key matches record 'surveys.csv:row:1480',detected
+surveys.csv:row:2289,__record__,"[""SITE-021-W2-V05""]",,duplicate key matches record 'surveys.csv:row:372',detected
+surveys.csv:row:2307,__record__,"[""SITE-050-W1-V12""]",,duplicate key matches record 'surveys.csv:row:1533',detected
+surveys.csv:row:2342,__record__,"[""SITE-001-W2-V10""]",,duplicate key matches record 'surveys.csv:row:1210',detected
+surveys.csv:row:2357,__record__,"[""SITE-005-W1-V02""]",,duplicate key matches record 'surveys.csv:row:1157',detected
+surveys.csv:row:2424,__record__,"[""SITE-048-W0-V05""]",,duplicate key matches record 'surveys.csv:row:1711',detected
+surveys.csv:row:2430,__record__,"[""SITE-005-W3-V05""]",,duplicate key matches record 'surveys.csv:row:2166',detected
+surveys.csv:row:2447,__record__,"[""SITE-103-W2-V04""]",,duplicate key matches record 'surveys.csv:row:1046',detected
+surveys.csv:row:2501,__record__,"[""SITE-020-W1-V09 ""]",,duplicate key matches record 'surveys.csv:row:1491',detected
+surveys.csv:row:2520,__record__,"[""SITE-082-W0-V06 ""]",,duplicate key matches record 'surveys.csv:row:38',detected
+surveys.csv:row:2571,__record__,"[""SITE-057-W2-V07""]",,duplicate key matches record 'surveys.csv:row:35',detected
+surveys.csv:row:2712,__record__,"[""SITE-115-W1-V01""]",,duplicate key matches record 'surveys.csv:row:1666',detected
+surveys.csv:row:2729,__record__,"[""SITE-055-W0-V07""]",,duplicate key matches record 'surveys.csv:row:1876',detected
+surveys.csv:row:2802,__record__,"[""SITE-109-W1-V05""]",,duplicate key matches record 'surveys.csv:row:1862',detected
+surveys.csv:row:3047,__record__,"[""SITE-044-W3-V01""]",,duplicate key matches record 'surveys.csv:row:2534',detected
+surveys.csv:row:3094,__record__,"[""SITE-011-W2-V10""]",,duplicate key matches record 'surveys.csv:row:1457',detected
+surveys.csv:row:3161,__record__,"[""SITE-029-W1-V03""]",,duplicate key matches record 'surveys.csv:row:387',detected
+surveys.csv:row:3167,__record__,"[""SITE-014-W0-V09""]",,duplicate key matches record 'surveys.csv:row:299',detected
+surveys.csv:row:3179,__record__,"[""SITE-061-W3-V07""]",,duplicate key matches record 'surveys.csv:row:2225',detected
+surveys.csv:row:3290,__record__,"[""SITE-072-W1-V11""]",,duplicate key matches record 'surveys.csv:row:1625',detected
+surveys.csv:row:3316,__record__,"[""SITE-092-W2-V11""]",,duplicate key matches record 'surveys.csv:row:2747',detected
+surveys.csv:row:3416,__record__,"[""site-115-w0-v11""]",,duplicate key matches record 'surveys.csv:row:1685',detected
+surveys.csv:row:3459,__record__,"[""SITE-059-W2-V06""]",,duplicate key matches record 'surveys.csv:row:1220',detected
+surveys.csv:row:3502,__record__,"[""SITE-106-W0-V02""]",,duplicate key matches record 'surveys.csv:row:3306',detected
+surveys.csv:row:3522,__record__,"[""SITE-010-W0-V05""]",,duplicate key matches record 'surveys.csv:row:1912',detected
+surveys.csv:row:3642,__record__,"[""SITE-076-W0-V11""]",,duplicate key matches record 'surveys.csv:row:3347',detected
+surveys.csv:row:3693,__record__,"[""SITE-043-W0-V09""]",,duplicate key matches record 'surveys.csv:row:317',detected
+surveys.csv:row:3797,__record__,"[""SITE-036-W1-V10""]",,duplicate key matches record 'surveys.csv:row:2872',detected
+surveys.csv:row:3817,__record__,"[""SITE-009-W3-V05""]",,duplicate key matches record 'surveys.csv:row:3803',detected
+surveys.csv:row:3829,__record__,"[""SITE-114-W2-V01""]",,duplicate key matches record 'surveys.csv:row:2915',detected
+surveys.csv:row:3839,__record__,"[""SITE-078-W0-V05""]",,duplicate key matches record 'surveys.csv:row:3337',detected
+surveys.csv:row:3870,__record__,"[""SITE-094-W1-V02""]",,duplicate key matches record 'surveys.csv:row:1646',detected
+surveys.csv:row:3893,__record__,"[""SITE-047-W0-V06""]",,duplicate key matches record 'surveys.csv:row:3213',detected
+surveys.csv:row:3993,__record__,"[""SITE-098-W3-V06""]",,duplicate key matches record 'surveys.csv:row:3293',detected
+surveys.csv:row:4063,__record__,"[""SITE-076-W0-V06""]",,duplicate key matches record 'surveys.csv:row:1856',detected
+surveys.csv:row:4081,__record__,"[""SITE-091-W1-V07""]",,duplicate key matches record 'surveys.csv:row:3823',detected
+surveys.csv:row:4105,__record__,"[""SITE-027-W2-V12""]",,duplicate key matches record 'surveys.csv:row:795',detected
+surveys.csv:row:4199,__record__,"[""SITE-096-W1-V09""]",,duplicate key matches record 'surveys.csv:row:3148',detected
+surveys.csv:row:4230,__record__,"[""SITE-019-W3-V11""]",,duplicate key matches record 'surveys.csv:row:2623',detected
+surveys.csv:row:4247,__record__,"[""SITE-077-W2-V05""]",,duplicate key matches record 'surveys.csv:row:1925',detected
+surveys.csv:row:4268,__record__,"[""SITE-038-W1-V02""]",,duplicate key matches record 'surveys.csv:row:1873',detected
+surveys.csv:row:4274,__record__,"[""site-052-w3-v08""]",,duplicate key matches record 'surveys.csv:row:2981',detected
+surveys.csv:row:4308,__record__,"[""SITE-062-W1-V05""]",,duplicate key matches record 'surveys.csv:row:3217',detected
+surveys.csv:row:4369,__record__,"[""SITE-061-W2-V05""]",,duplicate key matches record 'surveys.csv:row:1392',detected
+surveys.csv:row:4398,__record__,"[""SITE-065-W2-V11""]",,duplicate key matches record 'surveys.csv:row:4114',detected
+surveys.csv:row:4421,__record__,"[""SITE-117-W3-V05""]",,duplicate key matches record 'surveys.csv:row:3342',detected
+surveys.csv:row:4571,__record__,"[""SITE-108-W0-V11""]",,duplicate key matches record 'surveys.csv:row:185',detected
+surveys.csv:row:4623,__record__,"[""SITE-111-W2-V09""]",,duplicate key matches record 'surveys.csv:row:1609',detected
+surveys.csv:row:4636,__record__,"[""SITE-088-W1-V10""]",,duplicate key matches record 'surveys.csv:row:1795',detected
+surveys.csv:row:4651,__record__,"[""SITE-003-W1-V05""]",,duplicate key matches record 'surveys.csv:row:549',detected
+surveys.csv:row:4724,__record__,"[""SITE-055-W2-V07""]",,duplicate key matches record 'surveys.csv:row:2580',detected
+surveys.csv:row:4727,__record__,"[""SITE-035-W0-V04""]",,duplicate key matches record 'surveys.csv:row:2388',detected
+surveys.csv:row:4820,__record__,"[""SITE-070-W3-V03""]",,duplicate key matches record 'surveys.csv:row:1900',detected
+surveys.csv:row:4830,__record__,"[""SITE-101-W2-V06""]",,duplicate key matches record 'surveys.csv:row:4801',detected
+surveys.csv:row:4871,__record__,"[""SITE-109-W3-V08""]",,duplicate key matches record 'surveys.csv:row:2695',detected
+surveys.csv:row:4889,__record__,"[""SITE-010-W0-V01""]",,duplicate key matches record 'surveys.csv:row:2351',detected
+surveys.csv:row:4917,__record__,"["" SITE-058-W1-V01 ""]",,duplicate key matches record 'surveys.csv:row:4001',detected
+surveys.csv:row:4993,__record__,"[""SITE-046-W2-V04""]",,duplicate key matches record 'surveys.csv:row:3041',detected
+surveys.csv:row:5033,__record__,"[""SITE-009-W1-V04""]",,duplicate key matches record 'surveys.csv:row:4755',detected
+surveys.csv:row:5048,__record__,"[""SITE-080-W1-V08""]",,duplicate key matches record 'surveys.csv:row:2545',detected
+surveys.csv:row:5054,__record__,"[""SITE-025-W0-V01""]",,duplicate key matches record 'surveys.csv:row:3429',detected
+surveys.csv:row:5106,__record__,"[""SITE-079-W2-V05""]",,duplicate key matches record 'surveys.csv:row:1852',detected
+surveys.csv:row:5113,__record__,"[""SITE-018-W1-V11""]",,duplicate key matches record 'surveys.csv:row:4819',detected
+surveys.csv:row:5168,__record__,"[""SITE-023-W0-V03""]",,duplicate key matches record 'surveys.csv:row:101',detected
+surveys.csv:row:5191,__record__,"[""SITE-118-W3-V11""]",,duplicate key matches record 'surveys.csv:row:1058',detected
+surveys.csv:row:5208,__record__,"[""SITE-081-W2-V10""]",,duplicate key matches record 'surveys.csv:row:3691',detected
+surveys.csv:row:5267,__record__,"[""SITE-038-W2-V07""]",,duplicate key matches record 'surveys.csv:row:3748',detected
+surveys.csv:row:5298,__record__,"[""SITE-049-W0-V07""]",,duplicate key matches record 'surveys.csv:row:1917',detected
+surveys.csv:row:5302,__record__,"[""SITE-002-W3-V08""]",,duplicate key matches record 'surveys.csv:row:1988',detected
+surveys.csv:row:5361,__record__,"[""SITE-087-W3-V10""]",,duplicate key matches record 'surveys.csv:row:435',detected
+surveys.csv:row:5391,__record__,"[""SITE-052-W2-V09""]",,duplicate key matches record 'surveys.csv:row:2904',detected
+surveys.csv:row:5419,__record__,"[""SITE-097-W1-V01""]",,duplicate key matches record 'surveys.csv:row:3800',detected
+surveys.csv:row:5429,__record__,"[""SITE-052-W2-V04""]",,duplicate key matches record 'surveys.csv:row:20',detected
+surveys.csv:row:5443,__record__,"[""SITE-117-W2-V03""]",,duplicate key matches record 'surveys.csv:row:1754',detected
+surveys.csv:row:5494,__record__,"[""SITE-031-W1-V06""]",,duplicate key matches record 'surveys.csv:row:182',detected
+surveys.csv:row:5587,__record__,"[""SITE-009-W3-V07""]",,duplicate key matches record 'surveys.csv:row:2549',detected
+surveys.csv:row:5589,__record__,"[""SITE-095-W0-V09""]",,duplicate key matches record 'surveys.csv:row:1174',detected
+surveys.csv:row:5590,__record__,"[""SITE-099-W2-V04""]",,duplicate key matches record 'surveys.csv:row:403',detected
+surveys.csv:row:5601,__record__,"[""SITE-098-W3-V09""]",,duplicate key matches record 'surveys.csv:row:2256',detected
+surveys.csv:row:5603,__record__,"[""SITE-097-W1-V05""]",,duplicate key matches record 'surveys.csv:row:893',detected
+surveys.csv:row:5611,__record__,"[""SITE-058-W0-V12""]",,duplicate key matches record 'surveys.csv:row:671',detected
+surveys.csv:row:5613,__record__,"[""SITE-061-W2-V09""]",,duplicate key matches record 'surveys.csv:row:2793',detected
+surveys.csv:row:5614,__record__,"[""SITE-015-W3-V11""]",,duplicate key matches record 'surveys.csv:row:4180',detected
+surveys.csv:row:5701,__record__,"[""SITE-035-W0-V08""]",,duplicate key matches record 'surveys.csv:row:4836',detected
+surveys.csv:row:5702,__record__,"[""SITE-036-W2-V02""]",,duplicate key matches record 'surveys.csv:row:1992',detected
+surveys.csv:row:5732,__record__,"[""SITE-024-W0-V10""]",,duplicate key matches record 'surveys.csv:row:246',detected
+surveys.csv:row:5749,__record__,"[""SITE-070-W0-V10""]",,duplicate key matches record 'surveys.csv:row:5658',detected
+surveys.csv:row:5753,__record__,"[""SITE-082-W2-V05""]",,duplicate key matches record 'surveys.csv:row:1391',detected
+surveys.csv:row:5801,__record__,"[""SITE-078-W1-V09""]",,duplicate key matches record 'surveys.csv:row:1051',detected
+surveys.csv:row:5837,__record__,"[""SITE-026-W3-V05""]",,duplicate key matches record 'surveys.csv:row:892',detected
+surveys.csv:row:5850,__record__,"[""SITE-087-W2-V06""]",,duplicate key matches record 'surveys.csv:row:2069',detected
+surveys.csv:row:30,survey_id,SITE-030-W3-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:38,survey_id,SITE-082-W0-V06 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:54,wave, W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:125,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:165,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:170,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:173,survey_id, SITE-071-W2-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:197,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:199,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:230,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:260,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:261,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:265,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:280,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:280,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:290,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:317,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:329,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:346,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:387,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:395,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:471,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:477,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:478,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:517,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:524,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:560,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:585,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:594,survey_id, SITE-052-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:600,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:601,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:616,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:636,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:638,survey_id,SITE-017-W0-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:640,survey_id,SITE-007-W2-V05 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:645,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:653,survey_id,SITE-061-W0-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:664,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:675,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:683,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:698,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:706,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:738,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:740,survey_id, SITE-097-W0-V02 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:741,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:747,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:771,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:791,survey_id, SITE-011-W0-V06 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:793,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:815,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:818,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:826,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:831,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:880,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:896,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:912,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:917,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:924,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:969,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:979,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:987,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1007,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1025,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1052,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1074,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1090,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1102,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1102,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1121,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1130,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1139,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1140,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1187,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1208,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1216,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1223,survey_id,SITE-101-W1-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1227,survey_id,SITE-065-W1-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1242,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1287,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1302,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1307,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1341,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1343,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1349,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1354,survey_id,SITE-118-W0-V09 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1381,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1390,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1398,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1405,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1408,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1430,survey_id, SITE-060-W3-V09 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1458,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1481,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1491,survey_id,SITE-020-W1-V09 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1504,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1548,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1595,survey_id,SITE-038-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1611,survey_id,SITE-084-W2-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1613,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1628,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1640,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1652,survey_id,SITE-050-W3-V07 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1658,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1686,survey_id,SITE-018-W3-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1700,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1714,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1732,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1736,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1747,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1765,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1782,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1789,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1825,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1854,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1872,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1891,survey_id,SITE-023-W2-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1896,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1897,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1930,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1937,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1941,wave, W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1955,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1957,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1964,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1969,survey_id, SITE-045-W3-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:1970,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:1985,survey_id, SITE-115-W3-V02 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2001,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2016,survey_id,SITE-032-W3-V05 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2024,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2030,survey_id,SITE-046-W1-V02 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2035,survey_id, SITE-102-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2058,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2108,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2116,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2121,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2159,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2201,wave, W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2208,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2209,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2214,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2232,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2236,survey_id, SITE-036-W0-V05 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2260,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2280,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2329,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2343,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2356,survey_id, SITE-073-W2-V02 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2358,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2361,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2370,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2376,survey_id,SITE-049-W2-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2391,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2400,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2413,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2465,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2468,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2471,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2482,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2494,survey_id, SITE-047-W0-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2501,survey_id,SITE-020-W1-V09 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2520,survey_id,SITE-082-W0-V06 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2550,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2576,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2591,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2605,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2608,survey_id,SITE-097-W1-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2618,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2638,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2660,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2675,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2679,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2690,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2716,survey_id,SITE-091-W1-V12 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2742,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2846,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2847,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2860,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2891,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2904,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:2917,survey_id,SITE-032-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:2956,survey_id, SITE-055-W0-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3035,wave, W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3073,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3081,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3096,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3121,survey_id,SITE-093-W3-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3134,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3136,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3161,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3181,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3191,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3230,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3276,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3298,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3313,survey_id, SITE-022-W0-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3346,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3353,survey_id, SITE-013-W2-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3357,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3363,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3396,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3409,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3410,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3437,survey_id,SITE-107-W2-V05 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3440,survey_id,SITE-033-W3-V05 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3474,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3506,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3534,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3538,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3550,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3567,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3600,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3601,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3661,survey_id,SITE-020-W3-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3689,survey_id, SITE-033-W0-V11 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3693,time_of_day,day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3722,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3786,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3800,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3802,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3824,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3834,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3895,survey_id,SITE-069-W2-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:3915,wave, W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3923,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3948,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3950,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3959,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3984,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:3992,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4001,survey_id, SITE-058-W1-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4072,survey_id, SITE-054-W0-V09 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4095,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4149,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4173,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4186,survey_id, SITE-010-W2-V12 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4188,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4196,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4218,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4243,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4257,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4322,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4355,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4372,survey_id,SITE-006-W1-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4379,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4387,survey_id, SITE-083-W3-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4424,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4427,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4450,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4470,survey_id,SITE-112-W0-V08 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4474,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4474,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4504,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4515,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4529,survey_id,SITE-096-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4532,survey_id,SITE-064-W3-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4588,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4597,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4629,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4630,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4653,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4665,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4676,survey_id, SITE-074-W1-V07 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4690,survey_id,SITE-011-W0-V12 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4793,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4804,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4847,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4862,survey_id,SITE-115-W0-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4879,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4884,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4891,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4899,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4904,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:4917,survey_id, SITE-058-W1-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:4929,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5010,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5021,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5025,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5037,survey_id,SITE-108-W0-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5046,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5057,survey_id, SITE-037-W2-V07 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5079,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5107,survey_id, SITE-075-W0-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5115,survey_id,SITE-037-W0-V12 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5115,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5116,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5128,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5158,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5172,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5204,time_of_day,night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5212,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5222,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5223,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5230,wave,W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5248,wave, W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5256,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5278,wave, W0 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5309,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5364,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5367,survey_id, SITE-011-W3-V07 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5372,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5377,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5391,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5398,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5398,time_of_day, day ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5419,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5420,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5426,firmware, F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5432,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5478,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5493,time_of_day,dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5513,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5520,time_of_day, dawn ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5525,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5526,wave,W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5531,firmware,F2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5543,survey_id, SITE-084-W2-V01 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5546,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5547,firmware,F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5548,time_of_day, night ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5577,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5581,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5583,wave,W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5618,modality, audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5624,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5640,survey_id,SITE-006-W1-V03 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5645,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5650,survey_id,SITE-022-W2-V10 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5662,modality,camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5715,modality,audio ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5722,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5722,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5742,survey_id,SITE-028-W0-V04 ,,key value has leading or trailing whitespace,detected
+surveys.csv:row:5745,modality, camera ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5781,wave, W3 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5793,firmware, F1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5819,wave,W1 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5851,wave, W2 ,,categorical value has leading or trailing whitespace,detected
+surveys.csv:row:5863,modality,audio ,,categorical value has leading or trailing whitespace,detected

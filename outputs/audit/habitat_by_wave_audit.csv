@@ -1,0 +1,77 @@
+record_identifier,column_name,original_value,proposed_corrected_value,reason,correction_status
+habitat_by_wave.csv:row:3,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:5,canopy_fraction,NULL,,missing value,detected
+habitat_by_wave.csv:row:6,canopy_fraction,,,missing value,detected
+habitat_by_wave.csv:row:12,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:18,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:41,water_availability,NA,,missing value,detected
+habitat_by_wave.csv:row:65,fragmentation,,,missing value,detected
+habitat_by_wave.csv:row:72,canopy_fraction,NULL,,missing value,detected
+habitat_by_wave.csv:row:75,water_availability,NA,,missing value,detected
+habitat_by_wave.csv:row:76,disturbance_index,NA,,missing value,detected
+habitat_by_wave.csv:row:93,fragmentation,NULL,,missing value,detected
+habitat_by_wave.csv:row:95,canopy_fraction,NA,,missing value,detected
+habitat_by_wave.csv:row:101,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:103,disturbance_index,NULL,,missing value,detected
+habitat_by_wave.csv:row:134,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:148,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:153,disturbance_index,NULL,,missing value,detected
+habitat_by_wave.csv:row:158,disturbance_index,NULL,,missing value,detected
+habitat_by_wave.csv:row:162,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:163,water_availability,NA,,missing value,detected
+habitat_by_wave.csv:row:166,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:167,fragmentation,,,missing value,detected
+habitat_by_wave.csv:row:175,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:179,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:224,fragmentation,NULL,,missing value,detected
+habitat_by_wave.csv:row:238,fragmentation,,,missing value,detected
+habitat_by_wave.csv:row:245,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:265,disturbance_index,,,missing value,detected
+habitat_by_wave.csv:row:289,fragmentation,,,missing value,detected
+habitat_by_wave.csv:row:298,disturbance_index,NA,,missing value,detected
+habitat_by_wave.csv:row:304,canopy_fraction,NA,,missing value,detected
+habitat_by_wave.csv:row:308,water_availability,NULL,,missing value,detected
+habitat_by_wave.csv:row:317,water_availability,NA,,missing value,detected
+habitat_by_wave.csv:row:335,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:335,disturbance_index,,,missing value,detected
+habitat_by_wave.csv:row:345,water_availability,,,missing value,detected
+habitat_by_wave.csv:row:352,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:357,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:403,water_availability,NA,,missing value,detected
+habitat_by_wave.csv:row:404,canopy_fraction,,,missing value,detected
+habitat_by_wave.csv:row:404,disturbance_index,NULL,,missing value,detected
+habitat_by_wave.csv:row:439,disturbance_index,NA,,missing value,detected
+habitat_by_wave.csv:row:454,fragmentation,NA,,missing value,detected
+habitat_by_wave.csv:row:461,water_availability,,,missing value,detected
+habitat_by_wave.csv:row:491,disturbance_index,,,missing value,detected
+habitat_by_wave.csv:row:179,__record__,"[""SITE-041"", ""W0""]",,duplicate key matches record 'habitat_by_wave.csv:row:175',detected
+habitat_by_wave.csv:row:184,__record__,"[""SITE-046"", ""W0""]",,duplicate key matches record 'habitat_by_wave.csv:row:70',detected
+habitat_by_wave.csv:row:237,__record__,"[""SITE-096"", ""W2""]",,duplicate key matches record 'habitat_by_wave.csv:row:156',detected
+habitat_by_wave.csv:row:264,__record__,"[""SITE-088"", ""W1""]",,duplicate key matches record 'habitat_by_wave.csv:row:112',detected
+habitat_by_wave.csv:row:291,__record__,"[""SITE-115"", ""W3""]",,duplicate key matches record 'habitat_by_wave.csv:row:97',detected
+habitat_by_wave.csv:row:320,__record__,"[""SITE-055"", ""W1""]",,duplicate key matches record 'habitat_by_wave.csv:row:292',detected
+habitat_by_wave.csv:row:337,__record__,"[""SITE-089"", ""W3""]",,duplicate key matches record 'habitat_by_wave.csv:row:209',detected
+habitat_by_wave.csv:row:353,__record__,"[""SITE-078"", ""W1""]",,duplicate key matches record 'habitat_by_wave.csv:row:257',detected
+habitat_by_wave.csv:row:422,__record__,"[""SITE-053"", ""W0""]",,duplicate key matches record 'habitat_by_wave.csv:row:287',detected
+habitat_by_wave.csv:row:425,__record__,"[""SITE-101"", ""W2""]",,duplicate key matches record 'habitat_by_wave.csv:row:79',detected
+habitat_by_wave.csv:row:432,__record__,"[""SITE-056"", ""W2""]",,duplicate key matches record 'habitat_by_wave.csv:row:336',detected
+habitat_by_wave.csv:row:435,__record__,"[""SITE-068"", ""W1""]",,duplicate key matches record 'habitat_by_wave.csv:row:59',detected
+habitat_by_wave.csv:row:110,site_id, SITE-107 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:124,site_id, SITE-083 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:145,site_id, SITE-116 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:189,wave, W0 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:204,site_id, SITE-003 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:217,wave, W3 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:225,wave, W3 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:227,wave, W3 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:246,site_id, SITE-064 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:266,site_id,SITE-064 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:295,wave, W1 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:360,wave, W1 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:380,site_id,SITE-037 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:408,site_id,SITE-098 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:433,wave, W1 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:437,site_id,SITE-075 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:446,site_id,SITE-008 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:482,site_id,SITE-055 ,,key value has leading or trailing whitespace,detected
+habitat_by_wave.csv:row:486,site_id,SITE-115 ,,key value has leading or trailing whitespace,detected
