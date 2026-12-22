@@ -1,0 +1,11 @@
+species_id,guild,audio_suitability,camera_suitability,conservation_weight
+SP01,canopy_bird,0.447,0.526,3
+SP02,ground_mammal,0.75,0.294,1
+SP03,amphibian,0.414,0.643,2
+SP04,nocturnal_mammal,0.317,0.411,4
+SP05,understory_bird,0.618,0.704,2
+SP06,canopy_bird,0.83,0.347,1
+SP07,ground_mammal,0.617,0.677,4
+SP08,amphibian,0.757,0.264,2
+SP09,nocturnal_mammal,0.29,0.556,3
+SP10,understory_bird,0.866,0.529,1
