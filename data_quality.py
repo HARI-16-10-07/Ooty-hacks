@@ -253,7 +253,9 @@ def validate_records(
     values. Numeric/domain violations, unknown categories, and duplicate keys
     are detection-only, because safe repairs cannot be inferred. A category is
     considered out of domain only when its allowed values are configured.
-    Duplicate keys containing missing parts are skipped to avoid false matches.
+    Duplicate completeness and identity use original key values, so cleaning
+    cannot create source-duplicate findings. Keys containing missing parts are
+    skipped to avoid false matches.
     """
     _validate_columns(fieldnames, schema)
     selected_missing_columns = (
@@ -352,11 +354,10 @@ def validate_records(
                 )
 
     if schema.duplicate_key_columns:
-        first_occurrence: Dict[Tuple[str, ...], str] = {}
-        for index, output_record in enumerate(cleaned):
-            original = records[index]
+        first_occurrence: Dict[Tuple[Optional[str], ...], str] = {}
+        for index, original in enumerate(records):
             key_values = tuple(
-                output_record.get(column) or ""
+                original.get(column)
                 for column in schema.duplicate_key_columns
             )
             if any(_is_missing(value) for value in key_values):
@@ -368,15 +369,11 @@ def validate_records(
             if first_identifier is None:
                 first_occurrence[key_values] = record_identifier
                 continue
-            original_key = tuple(
-                original.get(column)
-                for column in schema.duplicate_key_columns
-            )
             audit.append(
                 AuditEntry(
                     record_identifier=record_identifier,
                     column_name=RECORD_COLUMN,
-                    original_value=json.dumps(original_key, ensure_ascii=False),
+                    original_value=json.dumps(key_values, ensure_ascii=False),
                     proposed_corrected_value=None,
                     reason=(
                         "duplicate key matches record {!r}".format(

@@ -11,6 +11,7 @@ from data_quality import (
     DETECTED,
     DataQualitySchema,
     NumericConstraint,
+    RECORD_COLUMN,
     validate_csv,
     validate_records,
 )
@@ -115,6 +116,61 @@ class ValidateRecordsTests(unittest.TestCase):
 
         self.assertEqual(len(audit), 2)
         self.assertTrue(all(entry.column_name == "batch" for entry in audit))
+
+    def test_explicit_missing_replacement_does_not_complete_duplicate_key(self):
+        """Check duplicate completeness against missing source key values."""
+        records = [
+            {"sample_id": "s1", "batch": ""},
+            {"sample_id": "s2", "batch": ""},
+        ]
+        schema = DataQualitySchema(
+            record_id_column="sample_id",
+            duplicate_key_columns=("batch",),
+            missing_replacements={"batch": "unknown"},
+        )
+
+        cleaned, audit = validate_records(
+            records, ("sample_id", "batch"), schema
+        )
+
+        self.assertEqual(
+            [row["batch"] for row in cleaned], ["unknown", "unknown"]
+        )
+        self.assertEqual(
+            [entry.correction_status for entry in audit], [APPLIED, APPLIED]
+        )
+        self.assertFalse(
+            any(entry.column_name == RECORD_COLUMN for entry in audit)
+        )
+
+    def test_distinct_source_categories_do_not_duplicate_after_normalization(self):
+        """Compare raw keys so separate aliases do not become source duplicates."""
+        records = [
+            {"sample_id": "s1", "category": "A"},
+            {"sample_id": "s2", "category": "Alpha"},
+        ]
+        schema = DataQualitySchema(
+            record_id_column="sample_id",
+            duplicate_key_columns=("category",),
+            categorical_values={"category": frozenset(("alpha",))},
+            categorical_aliases={
+                "category": {"A": "alpha", "Alpha": "alpha"}
+            },
+        )
+
+        cleaned, audit = validate_records(
+            records, ("sample_id", "category"), schema
+        )
+
+        self.assertEqual(
+            [row["category"] for row in cleaned], ["alpha", "alpha"]
+        )
+        self.assertEqual(
+            [entry.correction_status for entry in audit], [APPLIED, APPLIED]
+        )
+        self.assertFalse(
+            any(entry.column_name == RECORD_COLUMN for entry in audit)
+        )
 
     def test_rejects_replacement_that_violates_numeric_constraint(self):
         """Prevent explicit configuration from producing an invalid output."""
